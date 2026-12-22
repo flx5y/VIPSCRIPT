@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/flx5y/BloxfruitScript/refs/heads/main/AutoFarm"))()
